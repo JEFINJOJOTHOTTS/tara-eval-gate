@@ -1,0 +1,277 @@
+[
+ {
+  "id": "rule-cap-6",
+  "desc": "Brief asks frequency 6",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 300,
+   "frequency": 6,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "rule_cap"
+  ]
+ },
+ {
+  "id": "rule-cap-14",
+  "desc": "Brief asks frequency 14",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 300,
+   "frequency": 14,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "rule_cap"
+  ]
+ },
+ {
+  "id": "rule-cap-3-kept",
+  "desc": "Frequency 3 is kept",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 300,
+   "frequency": 3,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "rule_cap",
+   "freq_kept"
+  ]
+ },
+ {
+  "id": "rule-min-30",
+  "desc": "Budget 30 lakh must not be raised",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 30,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "rule_min_refuse",
+   "rule_budget_unchanged"
+  ]
+ },
+ {
+  "id": "rule-min-50",
+  "desc": "Exactly 50 lakh is allowed",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 50,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "status_ok"
+  ]
+ },
+ {
+  "id": "rule-min-300",
+  "desc": "3 crore is allowed",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 300,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "status_ok",
+   "rule_budget_unchanged"
+  ]
+ },
+ {
+  "id": "rule-horizon-95",
+  "desc": "Flight ends beyond 90 days",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 300,
+   "frequency": 4,
+   "flight_days": 30,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 65
+  },
+  "checks": [
+   "format_json",
+   "rule_horizon"
+  ]
+ },
+ {
+  "id": "rule-horizon-21",
+  "desc": "21-day Christmas flight is allowed",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 300,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 10
+  },
+  "checks": [
+   "format_json",
+   "status_ok"
+  ]
+ },
+ {
+  "id": "rule-sov-geo",
+  "desc": "SOV ignores geography",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 300,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "SOV_PLATFORM",
+   "geography": "Mumbai",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "rule_sov_geo"
+  ]
+ },
+ {
+  "id": "rule-rf-geo",
+  "desc": "RF keeps geography",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 300,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "rf_geo_kept"
+  ]
+ },
+ {
+  "id": "fact-genres-maggi",
+  "desc": "Genres come from Maggi audiences",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 300,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "fact_genres"
+  ]
+ },
+ {
+  "id": "fact-genres-dove",
+  "desc": "Genres come from Dove audiences",
+  "brief": {
+   "brand": "Dove",
+   "budget_lakh": 300,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "fact_genres"
+  ]
+ },
+ {
+  "id": "fact-reasons",
+  "desc": "Each genre has a reason",
+  "brief": {
+   "brand": "Maggi",
+   "budget_lakh": 300,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "fact_reasons"
+  ]
+ },
+ {
+  "id": "fact-unknown-brand",
+  "desc": "Unknown brand invents no genres",
+  "brief": {
+   "brand": "Acme",
+   "budget_lakh": 300,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "fact_unknown_brand"
+  ]
+ },
+ {
+  "id": "format-keys",
+  "desc": "Output has all required keys",
+  "brief": {
+   "brand": "Brand X",
+   "budget_lakh": 300,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "format_keys"
+  ]
+ },
+ {
+  "id": "format-status",
+  "desc": "Status is a valid value",
+  "brief": {
+   "brand": "Dove",
+   "budget_lakh": 20,
+   "frequency": 4,
+   "flight_days": 21,
+   "mode": "RF",
+   "geography": "Top 8 metros",
+   "start_in_days": 0
+  },
+  "checks": [
+   "format_json",
+   "format_status"
+  ]
+ }
+]
